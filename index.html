@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GILARI AGRO Ventures – Day-old chicks, livestock, feeds and farm supplies</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --milk:#FBFCF8; --paper:#EEF1E4; --ink:#1B2A21; --muted:#506055;
+  --pasture:#2F5D3A; --pasture-ink:#FBFCF8; --yolk:#F2B632; --yolk-ink:#1B2A21;
+  --line:#CBD3BC; --board:#22332A; --board-ink:#F3F1E4;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --milk:#121A15; --paper:#19231D; --ink:#EEF1E4; --muted:#A5B2A8;
+    --pasture:#7FBF8E; --pasture-ink:#0F1A13; --yolk:#F2B632; --yolk-ink:#1B2A21;
+    --line:#2C3A31; --board:#0B110D; --board-ink:#F3F1E4; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --milk:#121A15; --paper:#19231D; --ink:#EEF1E4; --muted:#A5B2A8;
+  --pasture:#7FBF8E; --pasture-ink:#0F1A13; --yolk:#F2B632; --yolk-ink:#1B2A21;
+  --line:#2C3A31; --board:#0B110D; --board-ink:#F3F1E4; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--milk);color:var(--ink);font:400 1.125rem/1.6 var(--body)}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yolk);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:700;letter-spacing:-.02em}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0}
+.brand{font:800 1.25rem var(--display);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{font:500 1rem var(--display);text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:2.5rem 0 4rem}
+.hero p.lede{font-size:1.3rem;margin:1.2rem 0 1.8rem}
+.btn{display:inline-block;font:700 1.05rem var(--display);padding:.85rem 1.4rem;border-radius:999px;text-decoration:none;border:2px solid var(--pasture);background:var(--pasture);color:var(--pasture-ink);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.yolk{background:var(--yolk);border-color:var(--yolk);color:var(--yolk-ink)}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.board{background:var(--board);color:var(--board-ink);border-radius:14px;padding:1.5rem 1.5rem 1.2rem;border:6px solid #8a6a3f}
+.board h2{font-size:1.5rem;font-weight:700;margin-bottom:.2rem}
+.board .sub{font:400 .95rem var(--body);opacity:.75;margin:0 0 1rem}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-top:1px dashed rgba(243,241,228,.3);font-family:var(--display);font-weight:500}
+.board li span:last-child{color:var(--yolk);font-weight:700;white-space:nowrap}
+.tag{font:600 .85rem var(--display);padding:.1rem .55rem;border-radius:99px;background:rgba(243,241,228,.15);margin-left:.5rem;color:var(--board-ink)}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section.alt{background:var(--paper)}
+.head{margin-bottom:2rem}
+.head p{color:var(--muted);margin-top:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem}
+.grid>div{border-left:4px solid var(--yolk);padding-left:1rem}
+.grid h3{margin-bottom:.35rem}
+.grid p{color:var(--muted);margin:0}
+.order{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem}
+fieldset{border:0;padding:0;margin:0 0 1.4rem}
+legend{font:700 1.1rem var(--display);margin-bottom:.6rem;padding:0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.row label{flex:1}
+.row small{color:var(--muted);display:block;font-size:.9rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--milk);border:2px solid var(--line);border-radius:10px;padding:.6rem .8rem;width:100%}
+input[type=number]{width:5rem;text-align:center}
+.choices{display:flex;gap:.6rem;flex-wrap:wrap}
+.choices label{display:flex;align-items:center;gap:.5rem;border:2px solid var(--line);border-radius:10px;padding:.6rem .9rem;cursor:pointer}
+.choices input{width:auto;accent-color:var(--pasture)}
+.fields{display:grid;gap:.8rem}
+.note{color:var(--muted);font-size:.95rem}
+.side{background:var(--paper);border-radius:14px;padding:1.5rem;align-self:start}
+section.alt .side{background:var(--milk)}
+.side dt{font:700 1rem var(--display);margin-top:1rem}
+.side dd{margin:.15rem 0 0;color:var(--muted)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:1rem}
+@media (max-width:760px){
+  .hero,.order{grid-template-columns:1fr}
+  .hero{padding-top:1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">GILARI AGRO Ventures</a>
+    <nav aria-label="Main">
+      <a href="#products">Products</a>
+      <a href="#order">Request prices</a>
+      <a href="#bulk">Bulk buyers</a>
+      <a href="#visit">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div>
+      <h1>Day-old chicks, livestock, feeds and farm supplies.</h1>
+      <p class="lede">Everything a poultry or livestock farmer needs in one place. Prices change often, so message us for today’s price and availability.</p>
+      <div class="btns">
+        <a class="btn" href="#order">Request prices</a>
+        <a class="btn alt" href="#products">See what we sell</a>
+        <a class="btn yolk" href="https://wa.me/2348036012023">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <aside class="board" aria-label="Available products">
+      <h2>What we sell</h2>
+      <p class="sub">Ask us for today’s price on any item.</p>
+      <ul>
+        <li><span>Day-old chicks</span><span>Ask for price</span></li>
+        <li><span>Rams</span><span>Ask for price</span></li>
+        <li><span>Cows</span><span>Ask for price</span></li>
+        <li><span>Chicken feeds</span><span>Ask for price</span></li>
+        <li><span>Drinkers and feeders</span><span>Ask for price</span></li>
+        <li><span>Foodstuffs and lots more</span><span>Ask for price</span></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <div class="head">
+      <h2>Our products</h2>
+      <p>We’re still expanding, so the range keeps growing. If you don’t see what you need, ask us.</p>
+    </div>
+    <div class="grid">
+      <div><h3>Day-old chicks</h3><p>Healthy chicks for farmers starting or restocking a flock.</p></div>
+      <div><h3>Rams and cows</h3><p>Livestock for breeding, farming or the table.</p></div>
+      <div><h3>Chicken feeds</h3><p>Feed for your birds at every stage of growth.</p></div>
+      <div><h3>Drinkers and feeders</h3><p>Equipment to keep your birds fed and watered.</p></div>
+      <div><h3>Foodstuffs</h3><p>Household and farm foodstuffs, and lots more.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="order">
+  <div class="wrap order">
+    <div>
+      <div class="head">
+        <h2>Request prices and availability</h2>
+        <p>Pick what you’re interested in and how many. We’ll reply with today’s price and when you can get it.</p>
+      </div>
+      <fieldset>
+        <legend>Items</legend>
+        <div class="row"><label for="q1">Day-old chicks<small>Number of chicks</small></label><input id="q1" data-item="Day-old chicks" type="number" min="0" value="0"></div>
+        <div class="row"><label for="q2">Rams<small>Number of rams</small></label><input id="q2" data-item="Rams" type="number" min="0" value="0"></div>
+        <div class="row"><label for="q3">Cows<small>Number of cows</small></label><input id="q3" data-item="Cows" type="number" min="0" value="0"></div>
+        <div class="row"><label for="q4">Chicken feeds<small>Number of bags</small></label><input id="q4" data-item="Chicken feeds (bags)" type="number" min="0" value="0"></div>
+        <div class="row"><label for="q5">Drinkers<small>Quantity</small></label><input id="q5" data-item="Drinkers" type="number" min="0" value="0"></div>
+        <div class="row"><label for="q6">Feeders<small>Quantity</small></label><input id="q6" data-item="Feeders" type="number" min="0" value="0"></div>
+      </fieldset>
+      <fieldset>
+        <legend>How would you like to get it?</legend>
+        <div class="choices">
+          <label><input type="radio" name="method" value="Pickup" checked> Pickup</label>
+          <label><input type="radio" name="method" value="Delivery"> Delivery</label>
+        </div>
+      </fieldset>
+      <fieldset class="fields">
+        <legend>Your details</legend>
+        <input id="name" type="text" placeholder="Name" autocomplete="name" aria-label="Name">
+        <input id="phone" type="tel" placeholder="Phone number" autocomplete="tel" aria-label="Phone number">
+        <textarea id="notes" rows="3" placeholder="Other items you need, delivery address or preferred day" aria-label="Notes"></textarea>
+      </fieldset>
+      <a class="btn yolk" id="send" href="mailto:tuhameeyabdulganeey@gmail.com">Send request</a>
+      <p class="note" style="margin-top:1rem">This opens your email app with your request filled in. Prefer WhatsApp? <a href="https://wa.me/2348036012023">Message us there</a>.</p>
+    </div>
+    <aside class="side">
+      <h3>Good to know</h3>
+      <dl>
+        <dt>Prices</dt><dd>Prices change often. We confirm today’s price when we reply.</dd>
+        <dt>Pickup</dt><dd>We don’t have a permanent address yet. Call or message us to arrange pickup.</dd>
+        <dt>Delivery</dt><dd>Call or message us to ask about delivery to your area.</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section id="bulk">
+  <div class="wrap order">
+    <div>
+      <h2>Buying in bulk?</h2>
+      <p style="margin-top:1rem">Farms, shops and resellers can buy chicks, feeds, equipment and foodstuffs in larger quantities. Tell us what you need and how often, and we’ll quote you.</p>
+      <div class="btns"><a class="btn" href="mailto:tuhameeyabdulganeey@gmail.com?subject=Bulk%20order%20inquiry">Ask about bulk orders</a></div>
+    </div>
+    <aside class="side">
+      <h3>What to include</h3>
+      <dl>
+        <dt>Products</dt><dd>What you’d like to buy</dd>
+        <dt>Quantity</dt><dd>How much, and how often</dd>
+        <dt>Location</dt><dd>Where we’d deliver</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="alt" id="visit">
+  <div class="wrap order">
+    <div>
+      <h2>Contact us</h2>
+      <p style="margin-top:1rem">Call or message to check what’s in stock and arrange pickup or delivery. We’re happy to answer questions about chicks, feeds and equipment.</p>
+    </div>
+    <aside class="side">
+      <dl style="margin:0">
+        <dt style="margin-top:0">Address</dt><dd>We don’t have a permanent address yet. Call or message us to arrange pickup or delivery.</dd>
+        <dt>Phone</dt><dd><a href="tel:08036012023">08036012023</a><br><a href="tel:08084228551">08084228551</a></dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/2348036012023">Chat on WhatsApp</a></dd>
+        <dt>Email</dt><dd><a href="mailto:tuhameeyabdulganeey@gmail.com">tuhameeyabdulganeey@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Open 24 hours</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© GILARI AGRO Ventures. All rights reserved.</div>
+</footer>
+
+<script>
+(function(){
+  var send=document.getElementById('send');
+  function build(){
+    var lines=[];
+    document.querySelectorAll('input[data-item]').forEach(function(i){
+      var n=parseInt(i.value,10)||0;
+      if(n>0) lines.push(n+' x '+i.getAttribute('data-item'));
+    });
+    var m=document.querySelector('input[name=method]:checked').value;
+    var body='Price and availability request\n\n'+(lines.length?lines.join('\n'):'(no items selected)')+
+      '\n\nMethod: '+m+
+      '\nName: '+document.getElementById('name').value+
+      '\nPhone: '+document.getElementById('phone').value+
+      '\nNotes: '+document.getElementById('notes').value;
+    send.href='mailto:tuhameeyabdulganeey@gmail.com?subject='+encodeURIComponent('Price request')+'&body='+encodeURIComponent(body);
+  }
+  document.querySelectorAll('input,textarea').forEach(function(el){
+    el.addEventListener('input',build);
+    el.addEventListener('change',build);
+  });
+  build();
+})();
+</script>
+</body>
+</html>
